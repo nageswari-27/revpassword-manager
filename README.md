@@ -25,5 +25,11 @@ A secure console-based Password Manager built using Java and Oracle Database.
 - database connection
 - main application class
 
+## Architecture Diagram
+![Architecture](Architecture.jpg)
+
+## Database ERD
+![ERD](ERD.jpg)
+
 ## Author
 Nageswari
